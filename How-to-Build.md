@@ -46,7 +46,8 @@ Click on the button and the "Download ZIP" option will appear:
 
 #### Make
 If you have Xcode installed, there is a chance that Make already exists on your system. You can test this by opening Terminal and typing `make`.
-If it is not installed already, you can download the command line tools package when you install Xcode, or use [Homebrew](https://brew.sh/) to install it.
+
+If it is not installed already, you can download the Command Line Tools package when you install Xcode, or use [Homebrew](https://brew.sh/) to install it.
 
 ### Toolchain
 Download and install the [GNU Embedded Toolchain for Arm.](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
