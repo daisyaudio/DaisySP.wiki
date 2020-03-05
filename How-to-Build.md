@@ -1,5 +1,3 @@
-# Compiling DaisySP on Linux, Mac, and Windows.
-
 ## 1. Get the Source
 Clone the [Daisy repository](https://github.com/electro-smith/daisysp) from Github using a terminal application, Github GUI client, or by downloading a .zip file from Github.com. 
 
