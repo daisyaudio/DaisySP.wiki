@@ -65,8 +65,9 @@ Once this is installed, you will need to [add the path to your environment varia
 
 ### Toolchain
 Download and install the [GNU Embedded Toolchain for Arm.](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
+On the final screen of the installer, there is a checkbox which will add the path to your environment variable. It is unchecked by default. Make sure to check this box if you don't want to add the path yourself. 
 
-Once this is installed, you will need to [add the path to your environment variables.](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/)
+If you did not tick the checkbox in the installer to add the path to your environment variables, you will need to [add the path to your environment variables.](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/)
 
 ## Linux
 
