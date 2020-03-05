@@ -36,11 +36,11 @@ Click on the button and the "Download ZIP" option will appear:
 
 # 2. Install the Dependencies
 
-- [Mac](##Mac)
+- [Mac](#Mac)
 
-- [Windows](##Windows)
+- [Windows](#Windows)
 
-- [Linux](##Linux)
+- [Linux](#Linux)
 
 ## Mac
 
