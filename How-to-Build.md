@@ -1,9 +1,9 @@
 # Steps
-- [Get the Source](#Get-the-Source)
+- [Get the Source](#1-Get-the-Source)
 
-- [Install the Dependencies](#Install-the-Dependencies)
+- [Install the Dependencies](#2-Install-the-Dependencies)
 
-- [Build the Project](#Build-the-Project)
+- [Build the Project](#3-Build-the-Project)
 
 # 1. Get the Source
 Clone the [Daisy repository](https://github.com/electro-smith/daisysp) from Github using a terminal application, Github GUI client, or by downloading a .zip file from Github.com. 
