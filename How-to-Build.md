@@ -1,4 +1,4 @@
-# 1. Get the Source
+## 1. Get the Source
 Clone the [Daisy repository](https://github.com/electro-smith/daisysp) from Github using a terminal application, Github GUI client, or by downloading a .zip file from Github.com. 
 
 ### Option 1: Cloning With a Terminal Application
@@ -27,7 +27,7 @@ Click on the button and the "Download ZIP" option will appear:
 
 ![](https://github.com/andrewikenberry/ES_libdaisy/blob/master/resources/download_repo_screenshot.PNG)
 
-# 2. Install the Dependencies
+## 2. Install the Dependencies
 
 - [Mac](##Mac)
 
@@ -75,7 +75,7 @@ sudo apt-get install build-essential
 ### Toolchain
 Download and install the [GNU Embedded Toolchain for Arm.](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
 
-# 3. Build the Project
+## 3. Build the Project
 In the root directory there is a script that will build the DaisySP library, and all of the examples. 
 
 To run this script, navigate to the Daisy repository in a terminal application (This is an example path, yours may be different):
