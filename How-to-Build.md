@@ -114,3 +114,8 @@ make
 
 ## Troubleshooting
 If your build was not successful, here are the most common reasons why:
+- [Mac](##Mac)
+
+- [Windows](##Windows)
+
+- [Linux](##Linux)
