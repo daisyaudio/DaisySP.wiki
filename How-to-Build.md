@@ -49,7 +49,7 @@ If you have Xcode installed, there is a chance that Make already exists on your 
 
 If it is not installed already, you can download the Command Line Tools package when you install Xcode, or use [Homebrew](https://brew.sh/) to install it.
 
-### Toolchain
+#### Toolchain
 Download and install the [GNU Embedded Toolchain for Arm.](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
 
 ## Windows
@@ -59,7 +59,7 @@ Make is included in the [GNUWin32](http://gnuwin32.sourceforge.net/packages/make
 
 Once this is installed, you will need to [add the path to your environment variables.](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/)
 
-### Toolchain
+#### Toolchain
 Download and install the [GNU Embedded Toolchain for Arm.](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
 
 On the final screen of the installer, there is a checkbox for adding the path to your environment variables. 
@@ -79,7 +79,7 @@ In a terminal application paste the following into your command prompt:
 sudo apt-get install build-essential
 ```
 
-### Toolchain
+#### Toolchain
 Download and install the [GNU Embedded Toolchain for Arm.](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
 
 # 3. Build the Project
