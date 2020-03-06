@@ -57,7 +57,7 @@ Below are instructions for the following operating systems:
 #### Make
 If you have Xcode installed, there is a chance that Make already exists on your system. You can test this by opening Terminal and typing `make`.
 
-If it is not installed already, you can download the Command Line Tools package when you install Xcode, or use [Homebrew](https://brew.sh/) to install it.
+If it is not installed already, you can download the Command Line Tools package [here](https://developer.apple.com/download/more/)when you install Xcode, or use [Homebrew](https://brew.sh/) to install it.
 
 #### ARM Toolchain
 
