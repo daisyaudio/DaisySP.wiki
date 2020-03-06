@@ -67,7 +67,7 @@ Once downloaded, extract the folder from the .tar file, and move it to a destina
 
 Once the file is moved, open up your bash_profile file (located at `~/.bash_profile`), and add the following lines:
 
-To find the bash_profile, go to your home profile folder in finder (/Users/<yourname>/) and then press `ctrl+shift+.`. this will reveal hidden files. If `.bash_profile` doesn't exist you can create a new text file with that name.
+To find the bash_profile, go to your home profile folder in finder (/Users/yourname/) and then press `ctrl+shift+.`. this will reveal hidden files. If `.bash_profile` doesn't exist you can create a new text file with that name.
 
 Add the following to `.bash_profile`
 
