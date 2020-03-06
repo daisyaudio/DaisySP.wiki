@@ -63,7 +63,7 @@ If it is not installed already, you can download the Command Line Tools package 
 
 Download and install the [GNU Embedded Toolchain for Arm.](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
 
-Once downloaded, extract the folder from the .tar file, and move it to a destination of your choice for example, `~/Developer/`
+Once downloaded, extract the folder from the .tar file, and move it to a destination of your choice for example, `~/Documents/`
 
 Once the file is moved, open up your bash_profile file (located at `~/.bash_profile`), and add the following lines:
 
