@@ -36,6 +36,16 @@ Click on the button and the "Download ZIP" option will appear:
 
 # 2. Install the Dependencies
 
+The following tools/dependencies are required for building DaisySP:
+- Make (for Makefile-based compilation of library and examples)
+- ARM Toolchain (used to cross compile for the Daisy processor)
+
+**optional**: The following tools/dependencies are required for building the documentation:
+- Python 3.0 or greater 
+- Pandoc 
+
+Below are instructions for the following operating systems:
+
 - [Mac](#Mac)
 
 - [Windows](#Windows)
