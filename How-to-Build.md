@@ -32,7 +32,7 @@ In the code tab of the DaisySP repository, you will see a green button in the to
 
 Click on the button and the "Download ZIP" option will appear:
 
-![](https://github.com/andrewikenberry/ES_libdaisy/blob/master/resources/download_repo_screenshot.PNG)
+![](https://github.com/andrewikenberry/ES_DaisySP/blob/master/resources/download_repo_screenshot.PNG)
 
 # 2. Install the Dependencies
 
