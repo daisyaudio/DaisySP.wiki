@@ -6,7 +6,7 @@
 - [Build the Project](#3-Build-the-Project)
 
 # 1. Get the Source
-Clone the [Daisy repository](https://github.com/electro-smith/daisysp) from Github using a terminal application, Github GUI client, or by downloading a .zip file from Github.com. 
+Clone the [DaisySP repository](https://github.com/electro-smith/daisysp) from Github using a terminal application, Github GUI client, or by downloading a .zip file from Github.com. 
 
 ### Option 1: Cloning With a Terminal Application
 If you are using a terminal, make sure that git is installed, navigate to the directory where you want the repository to be downloaded, and paste the following into your command prompt:
