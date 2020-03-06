@@ -13,3 +13,5 @@ This Wiki breaks down the terms used throughout the project to facilitate easy n
 **libDaisy** - Code library for hardware peripherals and drivers such as codec communication, ADC reads, USB implementation, etc. MIT license. 
 
 **DaisySP** - DSP Library for the Daisy product family...and elsewhere! DaisySP is an open source DSP library written in C++ and specifically tailored to embedded audio applications. MIT License
+
+**~** - On Mac/Linux, this is the path to your home folder (equivalent to /Users/yourname).
