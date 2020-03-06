@@ -69,7 +69,13 @@ Once the file is moved, open up your bash_profile file (located at `~/.bash_prof
 
 To find the bash_profile, go to your home profile folder in finder (/Users/yourname/) and then press `ctrl+shift+.`. this will reveal hidden files. If `.bash_profile` doesn't exist you can create a new text file with that name.
 
-Add the following to `.bash_profile`
+If you're creating the new file on mac using TextEdit. you will have to do a few extra steps:
+- Save the file as plain text (Edit->Change To Plain text) or `Ctrl+Shift+T`
+- Add the text in the code box below to the file, replacing the path to where you put the gcc-arm-none-eabi folder.
+- Save the file to your home directory (/Users/yourname)
+- Remove the .txt extension from the file. You can see/edit all file extensions by going to Finder->Preferences->Advanced and checking 'Show all filename extensions'
+
+Text to be added to .bash_profile
 
 ```
 ARMGCCPATH=~/Developer/gcc-arm-none-eabi-9-2019-q4-major/bin
