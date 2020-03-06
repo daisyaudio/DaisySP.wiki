@@ -47,3 +47,5 @@ The description can be longer, and should contain:
 - what was changed
 - why the change was necessary
 - any side-effects that may come from the change
+
+When a lot of people are working on the same files at once, Pull Requests can go stale quickly. Before merging a stale pull request, your branch will have to be rebased so that it is up to date with the current master before it can be merged.
