@@ -1,1 +1,1 @@
-Welcome to the DaisySP wiki!
+https://github.com/electro-smith/DaisyWiki/wiki
